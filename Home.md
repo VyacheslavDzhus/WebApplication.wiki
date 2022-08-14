@@ -1,0 +1,1 @@
+This is a small web application with backend and frontend for displaying RickAndMorty characters
